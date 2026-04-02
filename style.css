@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    background-image: url("background.jpg");
+
+}
+#container{
+    text-align: center;
+}
+
+#input{
+    font-size: 20px;
+}
+#button{
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: #12c7e3;
+    border: none;
+    color: white;
+}
+#hint,#chances{
+    font-size: 20px;
+}
+#guessedWord{
+    font-size: 30px;
+}
